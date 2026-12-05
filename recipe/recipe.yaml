@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: zstandard
-  version: 0.25.0
+  version: "0.26.0"
   zstd_version: 1.5.7
 
 package:
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7713e1179d162cf5c7906da876ec2ccb9c3a9dcbdffef0cc7f70c3667a205f0b
+  sha256: f8512a3ab00919f3a0352a02478b342bf33f6e71909a07e68a30a87b16c96471
 
 build:
-  number: 6
+  number: 0
 
 requirements:
   build:
