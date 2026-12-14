@@ -3,14 +3,14 @@ schema_version: 1
 context:
   name: zstandard
   version: "0.26.0"
-  zstd_version: 1.5.7
+  zstd_version: 1.6.0
 
 package:
   name: ${{ name }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
+  url: https:/files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
   sha256: f8512a3ab00919f3a0352a02478b342bf33f6e71909a07e68a30a87b16c96471
 
 build:
@@ -30,7 +30,7 @@ requirements:
     - pip
     - setuptools
     - cffi >=1.11
-    - zstd 1.5.7.*
+    - zstd 1.6.0.*
     - packaging
   run:
     - python
